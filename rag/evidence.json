@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "text": "The Earth revolves around the Sun. This is supported by extensive astronomical observations.",
+    "source": "Demo Evidence 1",
+    "source_url": null,
+    "published_at": null,
+    "stance": "supporting"
+  },
+  {
+    "id": 2,
+    "text": "The Earth rotates on its axis, producing the cycle of day and night.",
+    "source": "Demo Evidence 2",
+    "source_url": null,
+    "published_at": null,
+    "stance": "supporting"
+  },
+  {
+    "id": 3,
+    "text": "The Moon produces its own visible light.",
+    "source": "Demo Evidence 3",
+    "source_url": null,
+    "published_at": null,
+    "stance": "contradicting"
+  }
+]
