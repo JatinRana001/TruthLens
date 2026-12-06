@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+sentence-transformers
+faiss-cpu
+google-genai
+python-dotenv
+pydantic
+python-multipart
+
+#These are the Python dependencies used by your backend, ML pipeline, RAG system, and Gemini integration.Install them using:
+pip install -r requirements.txt
